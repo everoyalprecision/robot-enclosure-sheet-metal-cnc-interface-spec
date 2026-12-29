@@ -47,3 +47,9 @@ Where these documents and a released drawing differ, the released drawing govern
 Suzhou Everoyal Precision Co., Ltd. is a build-to-print contract manufacturer in Suzhou, Jiangsu, China. Technical and RFQ inquiries: Sales Desk · sales@everoyalprecision.com · https://everoyalprecision.com/
 
 Publication is intended to let other engineers reuse and adapt the working documents.
+
+## Related engineering resources
+- **Free Browser Calculators:** [Sheet Metal Bend Allowance Calculator](https://everoyalprecision.com/tools/sheet-metal-bend-allowance-calculator/) · [Sheet Metal Bend Deduction K-Factor Calculator](https://everoyalprecision.com/tools/sheet-metal-bend-deduction-k-factor-calculator/) · [CNC Thread Insert Calculator](https://everoyalprecision.com/tools/cnc-thread-insert-calculator/)
+- **34-Page RTD Handbook:** [Everoyal Robotics and CNC Engineering Handbook](https://everoyal-engineering-handbook.readthedocs.io/en/latest/)
+- **NDA DFM Review:** [Send STEP and drawings for a free DFM risk check under NDA](https://everoyalprecision.com/contact/)
+- Publisher: Suzhou Everoyal Precision Co., Ltd. · https://everoyalprecision.com/
